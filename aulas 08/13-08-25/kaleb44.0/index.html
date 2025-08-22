@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimCity 2D</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.2/p5.min.js"></script>
+</head>
+<body>
+    <div id="interface">
+        <div id="controls">
+            <button onclick="setBuildType('house')">🏠 Casa</button>
+            <button onclick="setBuildType('road')">🛣️ Estrada</button>
+            <button onclick="setBuildType('tree')">🌳 Árvore</button>
+            <button onclick="setBuildType('poste')">💡 Poste</button>
+            <button onclick="setBuildType('areia')">🏖️ Areia</button>
+        </div>
+        <div id="canvas-holder"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

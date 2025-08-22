@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>organizador financeiro pessoal</h1>
+
+        <section class="balance-summary">
+            <h2>saldo atual: <span id="current-balance">r$ 0,00</span></h2>
+        </section>
+
+        <section class="transaction-form">
+            <h2>adicionar nova transação</h2>
+            <form id="transaction-form">
+                <div class="form-group">
+                    <label for="description">descrição:</label>
+                    <input type="text" id="description"
+                    required placeholder="ex: conta de luz, salário">
+                </div>
+                <div class="form-group">
+                    <label for="amount">valor:</label>
+                    <input type="number" id="amount" step="0.01"
+                    required placeholder="ex: 50.00 (despesa), 200.00
+                    (receita)">
+                </div>
+                <div class="form-group">
+                    <label for="type">tipo:</label>
+                    <select id="type" required>
+                        <option value="expense">despesa</option>
+                        <option value="income">receita</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="category">categoria:</label>
+                    <select id="category" required>
+                        <option value="">selecione uma categoria</option>
+                    </select>
+                    <button type="button" id="add-category-btn"
+                    class="secondary-btn">adicionar categoria</button>
+                </div>
+                <button type="submit">adicionar transação</button>
+            </form>
+        </section>
+
+        <section class="transactions-list">
+            <h2> histórico de transações</h2>
+            <ul id="transactions-list">
+               </ul>
+        </section>
+    </div>
+    
+    <script src="script/script.js"></script>
+</body>
+</html>

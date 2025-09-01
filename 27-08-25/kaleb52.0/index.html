@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <title>Planejador de Viagem</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Meu Planejador de Viagem</h1>
+        <div class="section destination-input-section">
+            <h2>Adicionar Destinos</h2>
+            <div class="input-group">
+                <input type="text" id="destination-name-input" placeholder="Nome do Destino (ex: Paris, Praia do Forte)">
+                <button id="add-destination-btn" class="action-button primary">Adicionar destino</button>
+            </div>
+        </div>
+        <div class="section map-section">
+            <h2>Mapa da Viagem</h2>
+            <div class="map-container">
+                <img id="base-map-image" src="img/mapa.jpg" alt="Mapa Base">
+                <div id="map-hotspots" class="map-hotspots"></div>
+            </div>
+        </div>
+        <p class="map-hint">Clique nos pontos do mapa para ver os detalhes do destino</p>
+    
+        <div class="section checklist-section">
+            <h2>Checklists dos Destinos</h2>
+            <div id="destinations-list" class="destinations-list">
+                <p id="no-destination-message" class="empty-message">Nenhum destino adicionado ainda. Adicione um acima!</p>
+            </div>
+        </div>
+        <div id="message-box" class="modal">
+            <div class="modal-content">
+                <p id="message-text"></p>
+                <button id="close-message-btn" class="action-button">OK</button>
+            </div>
+        </div>
+    </div>
+    <script src="script/script.js"></script>
+</body>
+</html>
